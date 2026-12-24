@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: regex.txt
-! Last Modified: 2026-12-24 23:30:20
+! Last Modified: 2026-12-25 05:07:23
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
 
 *-ebgames.eb-cdn.com.au
@@ -31,14 +31,12 @@
 *.groups.office.live.com
 *.groups.photos.live.com
 *.groups.skydrive.live.com
-@@||*.mi-img.com^$important
 *.icedrive.io
 *.ip6.arpa
 *.karere.mega.nz
 *.livefilestore.com
 *.mesh.com
 *.mwbsys.com
-@@||*.micloud.xiaomi.net^$important
 *.office.com
 *.officeapps.live.com
 *.onedrive.com
@@ -48,32 +46,39 @@
 *.prod.do.dsp.mp.microsoft.com
 *.settings.live.net
 *.sonicbit.net
-@@||*.video.xiaomi.com^$important
 *.storage.live.com
 *.storage.msn.com
-@@||v*-dc-ad.ixigua.com^$important
 *.update.microsoft.com
 *.userstorage.mega.co.nz
 *.wns.windows.com
 *.ytimg.com
-@@||*.market.xiaomi.com^$important
-@@||*.market.mi-img.com^$important
-@@||f*.market.xiaomi.com^$important
-@@||f*.market.mi-img.com^$important
-@@||*.alipay.com^
-@@||*.alipay.com^$important
 *smartscreen-prod.microsoft.com
-@@cdn.*.qq.com
 *vod-adaptive.akamaized.net
-@@*.myapp.com
 a-*.a-msedge.net
-@@||*.imtt.qq.com^$important
-@@||*.lol.qq.com^$important
 accounts.google.com.*
-@@||*.y.qq.com^$important
-@@||*.img.mobile.sina.cn^$important
-@@||*.twimg.com^$important
-@@||*.cdninstagram.com^$important
+avatars*.githubusercontent.com
+cdn*-pic.xvideos-cdn.com
+cdn*-vid.xvideos-cdn.com
+d*.debrid.link
+dual-a-*.a-msedge.net
+galleryn*.awemdia.com
+github-production-release-asset-*.s3.amazonaws.com
+images-*.gog-statics.com
+img-*.xvideos-cdn.com
+ocsp*.globalsign.com
+qos*.ol.epicgames.com
+seed*.debrid.link
+st*.debrid.link
+static-*-cdn.eporner.com
+static-*.xvideos-cdn.com
+static*.behindthevoiceactors.com
+static*.brave.com
+static*.cdn.ubi.com
+static*.ubi.com
+statics-*.onestore.ms
+ubistatic*-a.akamaihd.net
+up*.debrid.link
+om^$important
 @@||*.gtimg.cn^$important
 @@*.flyme.cn
 avatars*.githubusercontent.com
