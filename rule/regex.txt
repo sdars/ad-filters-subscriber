@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: regex.txt
-! Last Modified: 2026-12-26 22:45:19
+! Last Modified: 2026-12-27 03:58:19
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
 
 *-ebgames.eb-cdn.com.au
@@ -54,9 +54,9 @@
 *.ytimg.com
 *smartscreen-prod.microsoft.com
 *vod-adaptive.akamaized.net
-a-*.a-msedge.net
 @@||*.mi-img.com^$important
 @@||*.micloud.xiaomi.net^$important
+a-*.a-msedge.net
 @@||*.video.xiaomi.com^$important
 @@||v*-dc-ad.ixigua.com^$important
 accounts.google.com.*
@@ -69,7 +69,6 @@ accounts.google.com.*
 @@cdn.*.qq.com
 @@*.myapp.com
 @@||*.imtt.qq.com^$important
-avatars*.githubusercontent.com
 @@||*.lol.qq.com^$important
 @@||*.y.qq.com^$important
 @@||*.img.mobile.sina.cn^$important
@@ -77,6 +76,7 @@ avatars*.githubusercontent.com
 @@||*.cdninstagram.com^$important
 @@||*.gtimg.cn^$important
 @@*.flyme.cn
+avatars*.githubusercontent.com
 cdn*-pic.xvideos-cdn.com
 cdn*-vid.xvideos-cdn.com
 d*.debrid.link
